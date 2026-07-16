@@ -1,0 +1,16 @@
+{
+  "name": "Khalil Aron Ruiz Portfolio",
+  "short_name": "Khalil.dev",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#030912",
+  "theme_color": "#030912",
+  "description": "Portafolio de Khalil Aron Ruiz, Desarrollador Full Stack.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
